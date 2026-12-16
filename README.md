@@ -11,12 +11,14 @@
 
 ## 🎥 Proje sunum videoları
 
+📁 **Bütün videolar (Google Drive klasörü):** [proje-2 videolar](https://drive.google.com/drive/folders/13BUZSY0A2JR06T3SJZDzims3DZgM4H28)
+
 | Sıra | Üye | Anlattığı bölüm | Video (Google Drive) |
 | :--- | :--- | :--- | :--- |
 | 1 | Süleyman Balsak | Bölüm 1 · Kümeleme | [izle](https://drive.google.com/file/d/1tDE3vfvijg-r0Ofsf8TJv3Tj52Hwl9g0/view?usp=sharing) |
-| 2 | Seda Erten | Bölüm 2 · Aykırı gözlem | _(bağlantı eklenecek)_ |
-| 3 | İlkin Urcan | Bölüm 3 · Alt grup analizi | _(bağlantı eklenecek)_ |
-| 4 | Aslıhan Semiz Varlı | Ek paket 1 · Kümeler ve sınıflandırma | _(bağlantı eklenecek)_ |
+| 2 | Seda Erten | Bölüm 2 · Aykırı gözlem | [klasörde](https://drive.google.com/drive/folders/13BUZSY0A2JR06T3SJZDzims3DZgM4H28) |
+| 3 | İlkin Urcan | Bölüm 3 · Alt grup analizi | [klasörde](https://drive.google.com/drive/folders/13BUZSY0A2JR06T3SJZDzims3DZgM4H28) |
+| 4 | Aslıhan Semiz Varlı | Ek paket 1 · Kümeler ve sınıflandırma | [klasörde](https://drive.google.com/drive/folders/13BUZSY0A2JR06T3SJZDzims3DZgM4H28) |
 
 *(Videolar sırayla izlenmelidir. Erişim izni: "Bağlantıya sahip olan herkes görüntüleyebilir".)*
 
